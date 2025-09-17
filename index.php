@@ -36,6 +36,7 @@ include("connection.php");
                 <li><a href="html/menu.php">MENU</a></li>
                 <li><a href="html/our-locations.php">OUR LOCATIONS</a></li>
                 <li><a href="html/reservation.php">RESERVATION</a></li>
+                <li><a href="html/my_order.php">MY ORDER</a></li>
                 <li><a href="html/newsletter.php">NEWSLETTER</a></li>
                 <li><a href="html/about.php">ABOUT US</a></li>
             </ul>

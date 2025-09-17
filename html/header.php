@@ -14,6 +14,7 @@ include("../connection.php");
                 <li><a href="menu.php">MENU</a></li>
                 <li><a href="our-locations.php">OUR LOCATIONS</a></li>
                 <li><a href="reservation.php">RESERVATION</a></li>
+                <li><a href="my_order.php">MY ORDER</a></li>
                 <li><a href="newsletter.php">NEWSLETTER</a></li>
                 <li><a href="about.php">ABOUT US</a></li>
             </ul>
